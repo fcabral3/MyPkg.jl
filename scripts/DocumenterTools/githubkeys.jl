@@ -1,8 +1,9 @@
-import Pkg;
+using Pkg: Pkg;
 currentFolder = @__DIR__
-Pkg.activate(currentFolder); Pkg.instantiate();
+Pkg.activate(currentFolder);
+Pkg.instantiate();
 
-import MyPkg
+using MyPkg: MyPkg
 
 # Install the package 'MyPkg' in development mode.
 using DocumenterTools: genkeys

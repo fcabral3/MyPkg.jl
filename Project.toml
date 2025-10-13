@@ -1,12 +1,14 @@
 name = "MyPkg"
 uuid = "5c928157-f0dd-410c-b4d2-3a300a026180"
-authors = ["Filipe Cabral"]
 version = "1.0.0-DEV"
+authors = ["Filipe Cabral"]
 
 [deps]
+JuliaFormatter = "98e50ef6-434e-11e9-1051-2b60c6c9e899"
 StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"
 
 [compat]
+JuliaFormatter = "2.1.6"
 StaticArrays = "1"
 julia = "1.10.8"
 

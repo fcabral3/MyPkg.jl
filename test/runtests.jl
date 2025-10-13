@@ -2,7 +2,7 @@ using MyPkg: foo
 using Test
 
 @testset "Foo test" begin
-    v = foo(10,5)
+    v = foo(10, 5)
     @test v[1] == 10
     @test v[2] == 5
     @test eltype(v) == Int
